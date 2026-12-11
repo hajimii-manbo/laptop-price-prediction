@@ -1,0 +1,22 @@
+# 前端依赖（可用 npm install 恢复，不上传）
+node_modules/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# 环境变量与本地凭据
+.env
+.env.local
+*.pem
+*.key
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

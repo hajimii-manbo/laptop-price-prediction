@@ -1,0 +1,35 @@
+===== 笔记本特征工程流水线报告 =====
+原始清洗样本：1303  特征工程后样本：1303
+原始字段：13  衍生后总特征：39
+筛选保留核心特征数量：20
+
+一、特征类型明细
+1. 硬件性能等级：CPU/GPU等级映射
+2. 容量数值化：内存/硬盘容量提取
+3. 品牌等级：高端品牌标记
+4. 屏幕尺寸分类
+5. 分类变量Label/OneHot编码
+
+二、筛选核心特征列表
+- Price_is_outlier
+- CPU_rank
+- GPU_rank
+- RAM_GB
+- Storage_GB
+- Weight_kg
+- CPU_rank_code
+- GPU_rank_code
+- Screen_category_code
+- Brand_Apple
+- Brand_MSI
+- Brand_Mediacom
+- Brand_Razer
+- Brand_Vero
+- OS_Chrome OS
+- OS_Linux
+- OS_No OS
+- OS_Windows 10
+- OS_Windows 7
+- OS_macOS
+
+三、特征缩放输出：标准化/归一化两套数据集
